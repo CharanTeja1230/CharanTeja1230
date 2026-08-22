@@ -4,9 +4,9 @@ Hello! I'm **Charan Teja**, a **Computer Science and Engineering graduate** pass
 
 🚀 I enjoy transforming ideas into practical software solutions, building intelligent applications, and solving real-world engineering problems. My experience spans **AI-powered systems, full-stack applications, IoT solutions, machine learning, cloud technologies, and developer tools**.<br><br>
 
-🧠 My technical journey includes hands-on experience with **Python, Java, C, C++, JavaScript, React, FastAPI, Node.js, REST APIs, Machine Learning, Generative AI, Computer Vision, and Cloud Computing**.<br><br>
+🧠 My technical journey includes hands-on experience with **Python, Java, C, C++, JavaScript, C#, React, FastAPI, Node.js, REST APIs, Machine Learning, Generative AI, Computer Vision, and Cloud Computing**.<br><br>
 
-💼 I have completed internships with **Geonixa, NSIC, and Swechha Foundation**, along with virtual experience programs from organizations including **AWS, Accenture, Deloitte, JPMorgan Chase and Company, Tata Group, and GitHub**.<br><br>
+💼 I have completed internships with **AICTE, Geonixa, NSIC, and Swechha Foundation**, along with virtual experience programs from organizations including **AWS, Accenture, Deloitte, JPMorgan Chase and Company, Tata Group, and GitHub**.<br><br>
 
 🏆 I have earned **40+ professional certifications and credentials** across Artificial Intelligence, Machine Learning, Cloud Computing, Software Engineering, Data Analytics, Cybersecurity, Programming, and DevOps.<br><br>
 
@@ -96,7 +96,7 @@ Hello! I'm **Charan Teja**, a **Computer Science and Engineering graduate** pass
 - 💻 **200+ LeetCode Problems Solved**
 - 📜 **40+ Professional Certifications and Credentials**
 - 💼 **12+ Internships and Virtual Experience Programs**
-- 🚀 **8+ Major Projects**
+- 🚀 **8+ Real Time Projects**
 - 🤖 Hands on experience in **Artificial Intelligence and Machine Learning**
 - ☁️ Practical exposure to **AWS and Google Cloud**
 - 🧠 Experience building **AI Agents and Multi Agent Systems**
